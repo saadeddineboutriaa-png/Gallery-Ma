@@ -4,9 +4,9 @@
  */
 
 /** Replace with your own GitHub repository URL after you push the project. */
-export const GITHUB_URL = "https://github.com/";
+export const GITHUB_URL = "https://github.com/saadeddineboutriaa-png/Gallery-Ma";
 
-export const AUTHOR = {
+export const AUTHOR = {https://github.com/saadeddineboutriaa-png/Gallery-Ma"
   name: "Saad Eddine Boutriaa",
   class: "3 DE AI G2",
   year: "2026",
